@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+        content="Our mission is simple: honest ingredients, exceptional taste, and thoughtful service." />
+    <title>F&B Shop — About Us</title>
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a class="brand" href="index.html">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">F&B Shop</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html" aria-current="page">About Us</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart <span id="cart-count"
+                    style="background:#e74c3c;color:#fff;border-radius:50%;padding:0 7px;font-size:0.9em;margin-left:2px;">0</span></a>
+        </div>
+    </header>
+
+    <main id="main" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">Our Story</h1>
+                <p class="section-sub">Crafting quality you can trust</p>
+            </div>
+
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&auto=format&fit=crop&q=80"
+                alt="Rustic table with fresh food and drinks"
+                style="border-radius:12px; margin-bottom:1.5rem;width: 50%;">
+
+            <p>Founded with a passion for honest ingredients and bold flavors, F&B Shop brings you freshly prepared
+                meals and beverages without shortcuts. We source responsibly, support local producers where possible,
+                and keep our menu seasonal to ensure quality and taste.</p>
+
+            <div class="feature-list">
+                <article class="feature">
+                    <h3>Ingredients First</h3>
+                    <p class="muted">We choose whole, natural ingredients and avoid artificial additives.</p>
+                </article>
+                <article class="feature">
+                    <h3>Made Daily</h3>
+                    <p class="muted">Small-batch preparation ensures freshness and consistency.</p>
+                </article>
+                <article class="feature">
+                    <h3>Community Focused</h3>
+                    <p class="muted">We partner with local suppliers and support sustainable practices.</p>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-columns"
+            style="display: flex; flex-wrap: wrap; gap: 2rem; justify-content: space-between; padding: 2.5rem 0 1.5rem 0;">
+            <!-- Brand/Description/Social -->
+            <div style="flex: 1 1 220px; min-width: 220px;">
+                <div class="footer-brand"
+                    style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem; display: flex; align-items: center;">
+                    <span class="logo-icon">🍽️</span> <span style="margin-left: 0.5rem;">F&B Shop</span>
+                </div>
+                <p class="muted" style="margin-bottom: 1.2rem;">Fresh, handcrafted food & beverages. Honest ingredients,
+                    exceptional taste, thoughtful service.</p>
+                <div style="display: flex; gap: 0.7rem;">
+                    <a href="#" aria-label="Instagram" style="font-size: 1.3rem;"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook" style="font-size: 1.3rem;"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X/Twitter" style="font-size: 1.3rem;"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <!-- Useful Links -->
+            <div style="flex: 1 1 160px; min-width: 160px;">
+                <h4 style="font-weight: 700; margin-bottom: 0.7rem;">USEFUL LINKS</h4>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Sign Up</a></li>
+                </ul>
+            </div>
+            <!-- Custom Area -->
+            <div style="flex: 1 1 160px; min-width: 160px;">
+                <h4 style="font-weight: 700; margin-bottom: 0.7rem;">CUSTOM AREA</h4>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Tracking List</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">My Cart</a></li>
+                </ul>
+            </div>
+            <!-- More Information -->
+            <div style="flex: 1 1 220px; min-width: 220px;">
+                <h4 style="font-weight: 700; margin-bottom: 0.7rem;">MORE INFORMATION</h4>
+                <p class="muted" style="margin-bottom: 1.2rem;">Contact: modirlleboudy902@gmail.com<br>+201126110951</p>
+            </div>
+        </div>
+        <div class="container footer-bottom"
+            style="text-align: left; margin-top: 1.5rem; padding-bottom: 1rem; color: #aaa; font-size: 1rem;">
+            <span>&copy; <span id="year">2025</span> F&B Shop. All rights reserved.</span>
+        </div>
+        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+</body>
+
+</html>

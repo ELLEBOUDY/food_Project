@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Browse our full range of fresh food and beverages." />
+    <title>F&B Shop — Products</title>
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container nav">
+            <a class="brand" href="index.html">
+                <span class="logo-icon">🍽️</span>
+                <span class="logo-text">F&B Shop</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" aria-current="page">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+                
+            </nav>
+            <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> Cart <span id="cart-count"
+                        style="background:#e74c3c;color:#fff;border-radius:50%;padding:0 7px;font-size:0.9em;margin-left:2px;">0</span></a>
+        </div>
+    </header>
+
+    <main id="main" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h1 class="section-title">All Products</h1>
+                <p class="section-sub">Select from our curated menu</p>
+            </div>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&auto=format&fit=crop&q=80"
+                            alt="Cold brew coffee in glass with ice" />
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-name">Cold Brew Coffee</h3>
+                        <div class="product-meta"><span class="muted">500 ml</span><span class="price">$4.50</span>
+                        </div>
+                    </div>
+                    <button class="btn"
+                        onclick="addToCart({name: 'Cold Brew Coffee', price: '$4.50', img: 'https://images.unsplash.com/photo-1511920170033-f8396924c348?w=800&auto=format&fit=crop&q=80', meta: '500 ml'})"><i
+                            class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&auto=format&fit=crop&q=80"
+                            alt="Cup of premium green tea" />
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-name">Premium Green Tea</h3>
+                        <div class="product-meta"><span class="muted">350 ml</span><span class="price">$3.20</span>
+                        </div>
+                    </div>
+                    <button class="btn"
+                        onclick="addToCart({name: 'Premium Green Tea', price: '$3.20', img: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&auto=format&fit=crop&q=80', meta: '350 ml'})"><i
+                            class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://www.kitchentreaty.com/wp-content/uploads/2025/03/fresh-squeezed-orange-juice-2.jpg"
+                            alt="Fresh orange juice in glass" />
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-name">Fresh Orange Juice</h3>
+                        <div class="product-meta"><span class="muted">300 ml</span><span class="price">$3.80</span>
+                        </div>
+                    </div>
+                    <button class="btn"
+                        onclick="addToCart({name: 'Fresh Orange Juice', price: '$3.80', img: 'https://www.kitchentreaty.com/wp-content/uploads/2025/03/fresh-squeezed-orange-juice-2.jpg', meta: '300 ml'})"><i
+                            class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://www.preciouscore.com/wp-content/uploads/2024/08/Chicken-Mayonnaise-Sandwich.jpg"
+                            alt="Whole-grain chicken sandwich" />
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-name">Chicken Sandwich</h3>
+                        <div class="product-meta"><span class="muted">Whole-grain</span><span class="price">$6.90</span>
+                        </div>
+                    </div>
+                    <button class="btn"
+                        onclick="addToCart({name: 'Chicken Sandwich', price: '$6.90', img: 'https://www.preciouscore.com/wp-content/uploads/2024/08/Chicken-Mayonnaise-Sandwich.jpg', meta: 'Whole-grain'})"><i
+                            class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&auto=format&fit=crop&q=80"
+                            alt="Garden salad bowl" />
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-name">Garden Salad</h3>
+                        <div class="product-meta"><span class="muted">Vegan</span><span class="price">$5.80</span></div>
+                    </div>
+                    <button class="btn"
+                        onclick="addToCart({name: 'Garden Salad', price: '$5.80', img: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=800&auto=format&fit=crop&q=80', meta: 'Vegan'})"><i
+                            class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-media">
+                        <img src="https://cravingsjournal.com/wp-content/uploads/2023/08/croissants-4.jpg"
+                            alt="Butter croissant on plate" />
+                    </div>
+                    <div class="product-body">
+                        <h3 class="product-name">Butter Croissant</h3>
+                        <div class="product-meta"><span class="muted">Fresh daily</span><span class="price">$2.40</span>
+                        </div>
+                    </div>
+                    <button class="btn"
+                        onclick="addToCart({name: 'Butter Croissant', price: '$2.40', img: 'https://cravingsjournal.com/wp-content/uploads/2023/08/croissants-4.jpg', meta: 'Fresh daily'})"><i
+                            class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <script src="js/cart.js"></script>
+        <div class="container footer-columns"
+            style="display: flex; flex-wrap: wrap; gap: 2rem; justify-content: space-between; padding: 2.5rem 0 1.5rem 0;">
+            <!-- Brand/Description/Social -->
+            <div style="flex: 1 1 220px; min-width: 220px;">
+                <div class="footer-brand"
+                    style="font-size: 2rem; font-weight: 700; margin-bottom: 0.5rem; display: flex; align-items: center;">
+                    <span class="logo-icon">🍽️</span> <span style="margin-left: 0.5rem;">F&B Shop</span>
+                </div>
+                <p class="muted" style="margin-bottom: 1.2rem;">Fresh, handcrafted food & beverages. Honest ingredients,
+                    exceptional taste, thoughtful service.</p>
+                <div style="display: flex; gap: 0.7rem;">
+                    <a href="#" aria-label="Instagram" style="font-size: 1.3rem;"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook" style="font-size: 1.3rem;"><i
+                            class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X/Twitter" style="font-size: 1.3rem;"><i
+                            class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+            <!-- Useful Links -->
+            <div style="flex: 1 1 160px; min-width: 160px;">
+                <h4 style="font-weight: 700; margin-bottom: 0.7rem;">USEFUL LINKS</h4>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="#">Login</a></li>
+                    <li><a href="#">Sign Up</a></li>
+                </ul>
+            </div>
+            <!-- Custom Area -->
+            <div style="flex: 1 1 160px; min-width: 160px;">
+                <h4 style="font-weight: 700; margin-bottom: 0.7rem;">CUSTOM AREA</h4>
+                <ul style="list-style: none; padding: 0; margin: 0;">
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">My Cart</a></li>
+                </ul>
+            </div>
+            <!-- More Information -->
+            <div style="flex: 1 1 220px; min-width: 220px;">
+                <h4 style="font-weight: 700; margin-bottom: 0.7rem;">MORE INFORMATION</h4>
+                <p class="muted" style="margin-bottom: 1.2rem;">Contact: modirlleboudy902@gmail.com<br>+201126110951</p>
+            </div>
+        </div>
+        <div class="container footer-bottom"
+            style="text-align: left; margin-top: 1.5rem; padding-bottom: 1rem; color: #aaa; font-size: 1rem;">
+            <span>&copy; <span id="year">2025</span> F&B Shop. All rights reserved.</span>
+        </div>
+        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+</body>
+
+</html>
